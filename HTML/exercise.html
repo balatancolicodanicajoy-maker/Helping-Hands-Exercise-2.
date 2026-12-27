@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Helping Hands | Community Charity</title>
+  <link rel="stylesheet" href="../CSS/exercise.css">
+</head>
+<body>
+  <header class="hero" id="top">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <a href="#top" class="brand">Helping Hands</a>
+      <button
+        id="menuBtn"
+        class="menu-btn"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        Menu
+      </button>
+      <div id="menu" class="nav-links">
+        <a href="#help">What We Do</a>
+        <a href="#causes">Causes</a>
+        <a href="#donate">Donate</a>
+        <a href="#story">Our Story</a>
+      </div>
+    </nav>
+
+    <div class="container">
+      <div class="hero-content">
+        <span class="badge">Community-Driven Impact</span>
+        <h1>Small acts, real change.</h1>
+        <p>
+          Join us in bringing nutritious food, quality learning materials, and
+          essential medical care to families who need support the most.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#donate">Donate Now</a>
+          <a class="btn btn-outline" href="#causes">Explore Causes</a>
+        </div>
+
+        <div class="hero-stats" aria-label="Impact Summary">
+          <div class="stat-item">
+            <strong id="totalRaised">₱52,000</strong>
+            <span>Total Raised</span>
+          </div>
+          <div class="stat-item">
+            <strong id="supporterCount">48</strong>
+            <span>Total Supporters</span>
+          </div>
+          <div class="stat-item">
+            <strong>3</strong>
+            <span>Core Programs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- What We Do Section -->
+    <section id="help" class="section container">
+      <div class="section-header">
+        <h2>What We Do</h2>
+        <p>Focused programs designed to deliver direct, measurable relief to local communities.</p>
+      </div>
+
+      <div class="grid three-col">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🍲</div>
+          <h3>Food</h3>
+          <p>Healthy, balanced daily meals for children and low-income households.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📚</div>
+          <h3>Education</h3>
+          <p>Books, notebooks, and essential school supplies to keep students learning.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🩺</div>
+          <h3>Medical</h3>
+          <p>Basic health check-ups, vitamins, and accessible over-the-counter medicine.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Causes Section with Live Progress -->
+    <section id="causes" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Active Causes</h2>
+          <p>Choose a program below to track real-time funding progress and contribute directly.</p>
+        </div>
+
+        <div class="grid three-col">
+          <article class="card cause-card" data-cause="food">
+            <span class="cause-tag">Nutrition</span>
+            <h3>Child Nutrition Drive</h3>
+            <p>Provides warm meals and food packs for 150 elementary students each week.</p>
+            <div class="progress-wrapper">
+              <div class="progress-meta">
+                <span class="raised-amount">₱18,500</span>
+                <span class="goal-amount">Goal: ₱30,000</span>
+              </div>
+              <div
+                class="progress-bar"
+                role="progressbar"
+                aria-label="Child Nutrition Drive funding progress"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="62"
+              >
+                <div class="progress-fill" style="width: 62%;"></div>
+              </div>
+              <small class="progress-percent">62% funded</small>
+            </div>
+            <button type="button" class="btn btn-secondary support-btn" data-target-cause="food">
+              Support This Cause
+            </button>
+          </article>
+
+          <article class="card cause-card" data-cause="education">
+            <span class="cause-tag">Learning</span>
+            <h3>School Supplies Kit</h3>
+            <p>Equips students with backpacks, writing tools, and reference materials.</p>
+            <div class="progress-wrapper">
+              <div class="progress-meta">
+                <span class="raised-amount">₱12,000</span>
+                <span class="goal-amount">Goal: ₱25,000</span>
+              </div>
+              <div
+                class="progress-bar"
+                role="progressbar"
+                aria-label="School Supplies Kit funding progress"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="48"
+              >
+                <div class="progress-fill" style="width: 48%;"></div>
+              </div>
+              <small class="progress-percent">48% funded</small>
+            </div>
+            <button type="button" class="btn btn-secondary support-btn" data-target-cause="education">
+              Support This Cause
+            </button>
+          </article>
+
+          <article class="card cause-card" data-cause="medical">
+            <span class="cause-tag">Healthcare</span>
+            <h3>Community Medical Aid</h3>
+            <p>Funds mobile check-ups, first-aid supplies, and basic prescriptions.</p>
+            <div class="progress-wrapper">
+              <div class="progress-meta">
+                <span class="raised-amount">₱21,500</span>
+                <span class="goal-amount">Goal: ₱40,000</span>
+              </div>
+              <div
+                class="progress-bar"
+                role="progressbar"
+                aria-label="Community Medical Aid funding progress"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="54"
+              >
+                <div class="progress-fill" style="width: 54%;"></div>
+              </div>
+              <small class="progress-percent">54% funded</small>
+            </div>
+            <button type="button" class="btn btn-secondary support-btn" data-target-cause="medical">
+              Support This Cause
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Donation Form & Supporters -->
+    <section id="donate" class="section container">
+      <div class="grid two-col">
+        <div class="panel">
+          <h2>Make a Donation</h2>
+          <p class="panel-subtitle">Every contribution directly updates our active cause trackers.</p>
+
+          <form id="donationForm" novalidate>
+            <div class="form-group">
+              <label for="causeSelect">Select Cause</label>
+              <select id="causeSelect" name="cause">
+                <option value="food">Child Nutrition Drive</option>
+                <option value="education">School Supplies Kit</option>
+                <option value="medical">Community Medical Aid</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <span class="field-label" id="quickAmountLabel">Quick Amount (PHP)</span>
+              <div class="amount-grid" role="group" aria-labelledby="quickAmountLabel">
+                <button type="button" class="amount-btn" data-amount="100" aria-pressed="false">₱100</button>
+                <button type="button" class="amount-btn" data-amount="500" aria-pressed="false">₱500</button>
+                <button type="button" class="amount-btn" data-amount="1000" aria-pressed="false">₱1,000</button>
+                <button type="button" class="amount-btn" data-amount="2500" aria-pressed="false">₱2,500</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="customAmount">Donation Amount (Whole Peso, Minimum ₱50)</label>
+              <input
+                type="number"
+                id="customAmount"
+                name="amount"
+                min="50"
+                max="10000000"
+                step="1"
+                inputmode="numeric"
+                placeholder="Enter amount (e.g. 500)"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="donorName">Your Name</label>
+              <input
+                type="text"
+                id="donorName"
+                name="donorName"
+                maxlength="60"
+                autocomplete="name"
+                placeholder="Enter your full name"
+                required
+              >
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Complete Donation</button>
+            <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside class="panel">
+          <h2>Recent Supporters</h2>
+          <p class="panel-subtitle">Latest contributors helping sustain our community efforts.</p>
+          <ul id="supporterList" class="supporter-list">
+            <li>
+              <div class="supporter-info">
+                <strong>Maria Santos</strong>
+                <span>Child Nutrition Drive</span>
+              </div>
+              <strong class="donation-badge">₱1,000</strong>
+            </li>
+            <li>
+              <div class="supporter-info">
+                <strong>Carlo Reyes</strong>
+                <span>School Supplies Kit</span>
+              </div>
+              <strong class="donation-badge">₱500</strong>
+            </li>
+            <li>
+              <div class="supporter-info">
+                <strong>Elena Cruz</strong>
+                <span>Community Medical Aid</span>
+              </div>
+              <strong class="donation-badge">₱2,000</strong>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section id="story" class="section section-alt">
+      <div class="container story-box">
+        <h2>Our Story</h2>
+        <p>
+          Helping Hands started as a small neighborhood initiative committed to
+          bridging everyday gaps in food security, education, and primary healthcare.
+          With full transparency and volunteer-led distribution, 100% of public
+          contributions go directly toward supplies and community outreach programs.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="currentYear"></span> Helping Hands Charity. All rights reserved.</p>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="../JAVASCRIPT/exercise.js"></script>
+</body>
+</html>
